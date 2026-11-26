@@ -1,130 +1,340 @@
+
 <div align="center">
 
-# Soil Mini Cooking
+# SOIL MINI COOKING
 
-**A bilingual, full-stack e-commerce platform built for a commercial client.**
+### Full-Stack E-Commerce & Business Management Platform
+
+A bilingual digital commerce experience, designed and developed for a commercial client.
+
+<br>
+
+[![VISIT LIVE WEBSITE](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-SOILMINICOOKING.COM-D74772?style=for-the-badge&logo=googlechrome&logoColor=white)](https://soilminicooking.com/)
+
+**[www.soilminicooking.com](https://soilminicooking.com/)**
+
+![Status](https://img.shields.io/badge/Status-Live_Production-2EA44F?style=flat-square)
+![Project](https://img.shields.io/badge/Project-Commercial_Client-222222?style=flat-square)
+![Source](https://img.shields.io/badge/Source_Code-Private-555555?style=flat-square)
+
+<br>
 
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=flat-square&logo=php&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-PDO-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-3D-222222?style=flat-square&logo=threedotjs&logoColor=white)
 ![SMTP](https://img.shields.io/badge/SMTP-PHPMailer-D74772?style=flat-square)
+![OAuth](https://img.shields.io/badge/Google-OAuth_2.0-4285F4?style=flat-square&logo=google&logoColor=white)
 
-[Live storefront](https://soilminicooking.com/) · [User experience](#01--customer-storefront) · [Admin workspace](#02--admin-workspace) · [Engineering](#03--engineering)
+<br>
 
-<img src="screenshots/01-home.png" alt="Soil Mini Cooking storefront home" width="100%" />
+[Customer Experience](#01--customer-storefront) ·
+[Admin Workspace](#02--admin-workspace) ·
+[Technology Stack](#03--technology-stack) ·
+[Engineering](#04--engineering)
+
+<br>
+
+<a href="https://soilminicooking.com/">
+  <img src="screenshots/01-home.png" alt="Soil Mini Cooking Live Website" width="100%" />
+</a>
+
+<sub>Click the preview to explore the live website.</sub>
 
 </div>
 
+---
+
 ## Overview
 
-A custom online store for miniature cookware, kitchen accessories and home essentials. The platform combines a responsive English/Bangla storefront with an independent administration workspace for managing the entire shopping experience.
+**Soil Mini Cooking** is a production e-commerce platform developed for a business specializing in miniature cookware, kitchen accessories and home essentials.
 
-## 01 · Customer storefront
+The platform brings together a responsive bilingual storefront, centralized business management, customer communication, secure authentication and automated order notifications within a single integrated system.
 
-Browse, search and filter products, manage a cart, check out, view orders, access PDF receipts and contact the shop directly. Supports cash on delivery and manual bKash payment-proof submission.
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center"><img src="screenshots/02-categories.png" alt="Storefront categories" width="100%" /><br/><b>Category discovery</b></td>
-    <td width="50%" align="center"><img src="screenshots/04-contact.png" alt="Contact and support" width="100%" /><br/><b>Contact &amp; support</b></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top"><img src="screenshots/03-shop.png" alt="Complete product catalog" width="300" /><br/><b>Product catalog</b></td>
-    <td width="50%" align="center" valign="top"><img src="screenshots/05-customer-chat.png" alt="Customer chat widget" width="300" /><br/><b>Customer messaging widget</b></td>
-  </tr>
-</table>
-
-## 02 · Admin workspace
-
-Manage inventory, prices, stock, categories, orders, payment verification, bilingual website content, account security and customer support from one dashboard.
-
-<table width="100%">
-  <tr><td colspan="2" align="center"><img src="screenshots/06-admin-overview.png" alt="Admin overview and recent orders" width="100%" /><br/><b>Dashboard &amp; order overview</b></td></tr>
-  <tr>
-    <td width="50%" align="center"><img src="screenshots/07-admin-products.png" alt="Product management" width="100%" /><br/><b>Product management</b></td>
-    <td width="50%" align="center"><img src="screenshots/08-admin-categories.png" alt="Category management" width="100%" /><br/><b>Category management</b></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="screenshots/09-admin-content.png" alt="Bilingual content editor" width="100%" /><br/><b>Content management</b></td>
-    <td width="50%" align="center"><img src="screenshots/10-admin-support.png" alt="Admin support inbox" width="100%" /><br/><b>Customer support inbox</b></td>
-  </tr>
-</table>
-
-## 03 · Engineering
-
-| Layer | Technology / approach |
+| Project | Details |
 | :--- | :--- |
-| Frontend | HTML5, CSS3, Vanilla JavaScript, optional Three.js |
-| Backend | PHP 8.2+, custom MVC architecture |
-| Database | SQLite, PDO, prepared statements |
-| Authentication | PHP sessions, password hashing, optional Google OAuth 2.0 / OpenID Connect |
-| Integrations | PHPMailer SMTP, pdf-lib, manual bKash verification |
-| UI/UX | Responsive glassmorphism, pastel palette, English/Bangla localization |
+| Live Website | [soilminicooking.com](https://soilminicooking.com/) |
+| Project Type | Commercial Client Project |
+| Development | Full-Stack Web Application |
+| Languages | English & Bengali |
+| Architecture | Custom MVC |
+| Source Code | Private & Proprietary |
 
-### Custom live chat
+---
 
-Built a lightweight, database-backed **human-to-human support system**, without an external chat service or AI model.
+## 01 · Customer Storefront
 
-```text
-Customer widget → PHP chat endpoints → SQLite → Admin inbox
-       ↑              JSON polling (15s)          │
-       └────────────────── Replies ───────────────┘
+A responsive shopping experience focused on product discovery, intuitive navigation and simplified purchasing.
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img src="screenshots/02-categories.png" alt="Category Discovery" width="100%" />
+      <br>
+      <b>Category Discovery</b>
+    </td>
+    <td width="50%" align="center">
+      <img src="screenshots/04-contact.png" alt="Contact and Support" width="100%" />
+      <br>
+      <b>Contact & Support</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/03-shop.png" alt="Product Catalog" width="100%" />
+      <br>
+      <b>Product Catalog</b>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="screenshots/05-customer-chat.png" alt="Customer Messaging" width="100%" />
+      <br>
+      <b>Customer Messaging</b>
+    </td>
+  </tr>
+</table>
+
+### Key Features
+
+- Responsive desktop, tablet and mobile interface
+- Product search and category-based filtering
+- Shopping cart and structured checkout
+- Customer accounts and Google authentication
+- Cash on delivery and manual bKash verification
+- Order history and downloadable PDF receipts
+- Integrated customer support messaging
+- English and Bengali language switching
+- Service worker and offline fallback
+
+<div align="center">
+
+[![Explore Storefront](https://img.shields.io/badge/Explore_Storefront-Visit_Website-D74772?style=for-the-badge)](https://soilminicooking.com/)
+
+</div>
+
+---
+
+## 02 · Admin Workspace
+
+A centralized administrative environment for managing products, inventory, orders, payments, website content and customer communication.
+
+<table width="100%">
+  <tr>
+    <td colspan="2" align="center">
+      <img src="screenshots/06-admin-overview.png" alt="Admin Dashboard Overview" width="100%" />
+      <br>
+      <b>Dashboard & Business Overview</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="screenshots/07-admin-products.png" alt="Product Management" width="100%" />
+      <br>
+      <b>Product Management</b>
+    </td>
+    <td width="50%" align="center">
+      <img src="screenshots/08-admin-categories.png" alt="Category Management" width="100%" />
+      <br>
+      <b>Category Management</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="screenshots/09-admin-content.png" alt="Content Management" width="100%" />
+      <br>
+      <b>Dynamic Content Management</b>
+    </td>
+    <td width="50%" align="center">
+      <img src="screenshots/10-admin-support.png" alt="Customer Support Inbox" width="100%" />
+      <br>
+      <b>Customer Support Inbox</b>
+    </td>
+  </tr>
+</table>
+
+### Management Modules
+
+| Module | Functionality |
+| :--- | :--- |
+| Dashboard | Business overview and order monitoring |
+| Products | Product creation, pricing and inventory |
+| Categories | Product classification and organization |
+| Orders | Order tracking and status management |
+| Payments | Payment-proof review and verification |
+| Content | Dynamic bilingual website content |
+| Support | Customer conversations and attachments |
+| Team | Administrative account management |
+| Security | Authentication and access control |
+
+> The administrative workspace is restricted to authorized business personnel.
+
+---
+
+## 03 · Technology Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| Frontend | HTML5, CSS3, Vanilla JavaScript |
+| Backend | PHP 8.2+ |
+| Database | SQLite, PDO |
+| Architecture | MVC, Repository & Service layers |
+| Authentication | PHP Sessions, Google OAuth 2.0, OpenID Connect |
+| Email Service | PHPMailer, TLS SMTP |
+| PDF Generation | pdf-lib |
+| Visual Experience | Three.js, CSS animations |
+| UI/UX | Glassmorphism, responsive layouts, pastel design system |
+| Web Capabilities | Service Worker, Offline Fallback |
+| Dependency Management | Composer |
+| Version Control | Git & GitHub |
+
+---
+
+## 04 · Engineering
+
+### System Architecture
+
+The application follows a modular MVC architecture, separating presentation, request handling, business logic and database operations.
+
+```mermaid
+flowchart TD
+    A[Customer Storefront] --> C[Application Router]
+    B[Admin Workspace] --> C
+    C --> D[Controllers]
+    D --> E[Service Layer]
+    E --> F[Repository Layer]
+    F --> G[(SQLite Database)]
+    E --> H[Authentication]
+    E --> I[Customer Messaging]
+    E --> J[Payment Verification]
+    E --> K[Notification Queue]
+    K --> L[Background Worker]
+    L --> M[SMTP Email Service]
 ```
 
-- Guest and authenticated customer sessions, with seven-day customer access and persistent admin archives.
-- Online/offline controls, text messages, private image/video/PDF uploads (up to 50 MB per file), and authorized attachment downloads.
+This separation improves maintainability, code reusability and independent management of business modules.
 
-### Authentication & security
+### Custom Live Chat
 
-- Separate customer/admin access; admin routes protected by authentication middleware, with owner-level controls.
-- Hashed passwords, session ID regeneration, HttpOnly/SameSite cookies and Secure cookies over HTTPS.
-- CSRF tokens on POST routes, login throttling and PDO prepared statements.
-- Google OAuth state, nonce, PKCE and ID-token signature/claim validation; MIME-checked uploads stored privately with access checks.
+Instead of relying on an external messaging service, a custom database-backed customer support system was implemented using PHP, JavaScript and SQLite.
 
-### SMTP & order notifications
-
-```text
-Order placed → SQLite notification outbox → PHP CLI worker
-                                               ↓
-                                    PHPMailer → TLS SMTP → Admin email
+```mermaid
+flowchart LR
+    A[Customer Widget] <--> B[PHP Chat Endpoints]
+    B <--> C[(SQLite)]
+    C <--> D[Admin Support Inbox]
 ```
 
-Order alerts are queued within the order transaction and sent asynchronously by a separate worker. Failed deliveries use exponential-backoff retries; a worker lock prevents overlapping runs. Emails direct administrators to the protected order page rather than exposing customer records.
+- Automatic JSON polling every 15 seconds
+- Guest and authenticated customer sessions
+- Online and offline availability controls
+- Seven-day customer conversation access
+- Persistent administrative archives
+- Private image, video and PDF attachments
+- Authorized attachment downloads
 
-## 04 · Run locally
+The system enables direct human-to-human communication without requiring a third-party chat platform or AI service.
 
-Requires **PHP 8.2+** with the extensions listed in [deployment notes](docs/DEPLOYMENT.md). PHP is not bundled.
+### Authentication & Security
 
-1. Clone the private repository and enter the project folder.
-2. Run `START-WEBSITE.bat` on Windows to launch the local server.
-3. Run `CREATE-LOCAL-ADMIN.bat` to create your own administrator credentials, then visit `/admin/login` on the local server.
+Security mechanisms are integrated across both customer and administrative workflows.
 
-Google authentication and SMTP are disabled until privately configured. For SMTP, run `composer install`, configure `config/notifications.local.php` using the supplied example, and schedule `php scripts/send-notifications.php`. Use fictional data and do not make real payments in the demo.
+| Mechanism | Implementation |
+| :--- | :--- |
+| Password Protection | Secure password hashing |
+| Request Security | CSRF token validation |
+| Database Security | PDO prepared statements |
+| Session Security | Session regeneration and protected cookies |
+| Access Control | Protected admin routes and owner-level controls |
+| Login Protection | Authentication throttling |
+| Google Authentication | OAuth 2.0, state, nonce and PKCE |
+| File Security | MIME validation and private storage |
+| Configuration | Separation of credentials from source code |
 
-<details>
-<summary><b>Project structure</b></summary>
+Google authentication additionally includes ID-token signature and claim validation.
 
-```text
-app/          MVC controllers, services, repositories
-config/       Configuration and localization
-database/   SQL schema and sanitized catalog fixture
-public/       Web root, styles, scripts and image assets
-routes/       Application routes
-scripts/      Setup, validation and notification worker
-views/        Customer and admin templates
-storage/      Local runtime data (ignored by Git)
-screenshots/  UI showcase
+### SMTP & Automated Notifications
+
+To avoid delaying checkout with synchronous email delivery, order notifications are processed through a database-backed outbox and a separate background worker.
+
+```mermaid
+flowchart LR
+    A[Order Placed] --> B[Notification Outbox]
+    B --> C[PHP CLI Worker]
+    C --> D[PHPMailer]
+    D --> E[TLS SMTP]
+    E --> F[Admin Email]
 ```
 
-</details>
+- Transaction-based notification queuing
+- Asynchronous email processing
+- Exponential-backoff retry mechanism
+- Worker locking to prevent overlapping execution
+- Protected administrative order links
+
+This approach separates email delivery from the customer checkout workflow and improves resilience against temporary SMTP failures.
+
+### Payment Verification
+
+A structured payment workflow supports cash on delivery and manual bKash payment verification.
+
+Customers submit payment evidence, which authorized administrators review before confirming payment.
+
+### Dynamic Bilingual Content
+
+English and Bengali website content can be managed directly through the admin workspace without modifying the application source code.
+
+### Responsive UI & Application Resilience
+
+A consistent visual experience is maintained through reusable interface components, adaptive layouts, lightweight animations and offline fallback functionality.
+
+---
+
+## 05 · Project Highlights
+
+| Area | Implementation |
+| :--- | :--- |
+| E-Commerce | Complete customer shopping workflow |
+| Administration | Centralized business management |
+| Communication | Custom customer-to-admin messaging |
+| Automation | Asynchronous SMTP notifications |
+| Localization | English and Bengali support |
+| Security | Multi-layer authentication and access controls |
+| Architecture | Modular MVC with repository and service layers |
+| Design | Responsive, modern visual experience |
+
+---
+
+## 06 · Project Access & Confidentiality
+
+This repository serves exclusively as a **public project showcase and technical case study**.
+
+The production application was developed for a commercial client. Its proprietary source code, internal configuration, credentials and customer records are maintained separately and are not publicly distributed.
+
+Administrative access is restricted to authorized personnel. Screenshots and technical documentation are intended for professional demonstration, subject to client authorization.
+
+To experience the application, visit the live production website.
 
 ---
 
 <div align="center">
 
-**Commercial client project · Private repository**
+## Experience Soil Mini Cooking
 
-This development edition excludes production credentials and customer records. Screenshots are from the original storefront and admin interface; sensitive details are redacted. Source code and brand assets must not be redistributed without client authorization.
+<a href="https://soilminicooking.com/">
+  <img src="screenshots/01-home.png" alt="Explore Soil Mini Cooking" width="80%" />
+</a>
+
+<br><br>
+
+[![VISIT LIVE WEBSITE](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-SOILMINICOOKING.COM-D74772?style=for-the-badge&logo=googlechrome&logoColor=white)](https://soilminicooking.com/)
+
+<br>
+
+**Designed. Developed. Delivered.**
+
+Commercial Client Project · Live Production · Private Source Code
+
+Developed by **Arafat Rahman Lisan**
+
+[GitHub Profile](https://github.com/arafat-rahman-lisan)
 
 </div>
